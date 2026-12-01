@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<title>Estimation personnelle — The Interior by Caroline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+.hero{padding:96px 48px 44px;text-align:center;border-bottom:1px solid var(--rule);}
+.hero-eyebrow{font-family:var(--serif);font-style:italic;font-size:13px;color:var(--muted);margin-bottom:16px;}
+.hero h1{font-size:clamp(40px,5.4vw,78px);line-height:.95;margin-bottom:18px;}
+.hero-sub{font-family:var(--serif);font-style:italic;font-size:clamp(14px,1.5vw,17px);color:var(--ink-soft);max-width:520px;margin:0 auto;line-height:1.55;}
+
+.section-eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.section-title{font-size:clamp(28px,3.2vw,42px);line-height:1.02;}
+.bloc{display:grid;grid-template-columns:1fr 1.7fr;border-bottom:1px solid var(--rule);}
+.bloc-head{padding:52px 48px;border-right:1px solid var(--rule);background:linear-gradient(140deg,rgba(196,123,108,.13) 0%,rgba(196,164,108,.08) 50%,rgba(180,190,170,.08) 100%);}
+.bloc-note{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink-soft);line-height:1.6;margin-top:14px;}
+.bloc-body{padding:52px 48px;}
+.muted{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);line-height:1.6;margin-top:18px;}
+.reco{font-family:var(--serif);font-size:clamp(19px,2vw,24px);line-height:1.45;color:var(--ink);margin-top:28px;max-width:640px;}
+.reco em{font-style:italic;color:var(--accent-deep);}
+
+table.est{width:100%;border-collapse:collapse;}
+table.est th{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:400;text-align:left;padding:0 0 12px;border-bottom:1px solid var(--ink);}
+table.est td{font-family:var(--serif);font-size:17px;color:var(--ink-soft);padding:14px 0;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.35;}
+table.est .r{text-align:right;white-space:nowrap;padding-left:20px;}
+table.est tr.tot td{font-family:var(--display);font-weight:300;font-size:20px;color:var(--ink);border-bottom:1px solid var(--ink);}
+table.val td.big{font-family:var(--display);font-weight:300;font-size:22px;color:var(--ink);}
+table.val tr.small td{font-size:15px;color:var(--muted);}
+table.val .hl{background:rgba(196,123,108,.12);padding-right:12px;}
+
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.chiffre{border-top:1px solid var(--ink);padding-top:16px;}
+.chiffre-num{font-family:var(--display);font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1;letter-spacing:-.02em;}
+.chiffre-titre{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--accent-deep);margin:6px 0 10px;}
+.chiffre-txt{font-family:var(--serif);font-size:15px;line-height:1.5;color:var(--ink-soft);}
+.sources{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--muted);line-height:1.6;margin-top:32px;}
+.form-sig{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--muted);margin-top:22px;}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;}
+
+/* porte d'accès */
+.gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:96px 24px 48px;}
+.gate-box{max-width:420px;width:100%;text-align:center;}
+.gate-box h1{font-size:clamp(30px,4vw,44px);line-height:1;margin:10px 0 14px;}
+.gate-box p.note{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink-soft);line-height:1.55;margin-bottom:30px;}
+.gate-box input{width:100%;background:none;border:none;border-bottom:1px solid var(--ink);padding:8px 0;text-align:center;font-family:var(--mono);font-size:20px;letter-spacing:.35em;color:var(--ink);outline:none;transition:border-color .2s;}
+.gate-box input:focus{border-bottom-color:var(--accent);}
+.gate-box button{margin-top:26px;}
+.gate-err{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--accent-deep);min-height:20px;margin-top:14px;}
+
+@media(max-width:768px){
+  nav{padding:0 20px;}
+  .hero{padding:84px 24px 32px;}
+  .bloc{grid-template-columns:1fr;}
+  .bloc-head{border-right:none;border-bottom:1px solid var(--rule);padding:32px 24px;}
+  .bloc-body{padding:32px 24px;}
+  .chiffres{grid-template-columns:1fr;gap:22px;}
+  table.est td{font-size:15px;}
+  table.est .r{padding-left:10px;}
+}
+@media print{nav,.gate{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">the <em>interior</em> by caroline</a>
+  <ul class="nav-links"><li><a href="contact.html">contact</a></li></ul>
+</nav>
+
+<div class="gate" id="gate">
+  <div class="gate-box">
+    <p class="eyebrow">— estimation personnelle —</p>
+    <h1>un accès <em>réservé</em></h1>
+    <p class="note">saisissez le code qui accompagne mon message pour consulter votre estimation.</p>
+    <form id="gate-form" autocomplete="off">
+      <input id="code" type="password" inputmode="text" maxlength="12" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="code d'accès" required />
+      <button type="submit" class="btn btn-dark">consulter →</button>
+      <p class="gate-err" id="gate-err" role="alert"></p>
+    </form>
+  </div>
+</div>
+
+<main id="content" hidden></main>
+
+<footer>
+  <div class="footer-top">
+    <div>
+      <p class="f-logo">the <em>interior</em> by caroline</p>
+      <p class="f-tagline">une signature, un regard, des intérieurs<br/>— paris &amp; sa région.</p>
+      <a href="https://greenpartners.fr" target="_blank" rel="noopener"><img src="logo_greenpartners.png" alt="GreenPartners Immobilier" style="height:28px;width:auto;object-fit:contain;opacity:.85;" /></a>
+    </div>
+    <div class="f-col"><h4>le site</h4><ul><li><a href="index.html">accueil</a></li><li><a href="vendre.html">vendre</a></li><li><a href="contact.html">contact</a></li></ul></div>
+    <div class="f-col"><h4>caroline</h4><ul><li><a href="tel:+33602106754">téléphone</a></li><li><a href="https://wa.me/33602106754">whatsapp</a></li><li><a href="https://instagram.com/theinteriorbycaroline">@theinteriorbycaroline</a></li></ul></div>
+    <div class="f-col"><h4>légal</h4><ul><li><a href="mentions-legales.html">mentions légales</a></li><li><a href="confidentialite.html">confidentialité</a></li><li><a href="honoraires.html">honoraires</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p class="f-copy">© caroline · 2026 — paris &amp; sa région</p><p class="f-made">document confidentiel</p></div>
+</footer>
+
+<script>
+(function(){
+  var P = {"s": "gjZcEBdcjdQ7LRA4uWpf2Q==", "n": "AjSG1NUswRJoGgpK", "c": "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", "i": 600000};
+  function b64(s){var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a;}
+  async function open(code){
+    var enc=new TextEncoder();
+    var base=await crypto.subtle.importKey('raw',enc.encode(code.trim().toLowerCase()),'PBKDF2',false,['deriveKey']);
+    var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(P.s),iterations:P.i,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    var buf=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(P.n)},key,b64(P.c));
+    return new TextDecoder().decode(buf);
+  }
+  var form=document.getElementById('gate-form'),err=document.getElementById('gate-err');
+  form.addEventListener('submit',async function(e){
+    e.preventDefault(); err.textContent='';
+    if(!window.crypto||!crypto.subtle){err.textContent='ouvrez cette page depuis le site sécurisé (https).';return;}
+    try{
+      var html=await open(document.getElementById('code').value);
+      var c=document.getElementById('content');
+      c.innerHTML=html; c.hidden=false;
+      document.getElementById('gate').style.display='none';
+      window.scrollTo(0,0);
+    }catch(x){err.textContent='code incorrect, merci de réessayer.';}
+  });
+})();
+</script>
+</body>
+</html>
